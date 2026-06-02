@@ -1,8 +1,6 @@
 # 🏭 Industrial Bottle Defect Detection
 
-<div align="center">
-  <img src="results/fig_5_4_predictions_exemples.png" alt="Prediction Examples" width="100%">
-</div>
+
 
 **Mini-project for AI in Industrial Environments** — Detecting manufacturing defects on bottles using the MVTec AD dataset. This project implements and compares two distinct approaches: Classical Computer Vision and Deep Learning.
 
@@ -118,10 +116,7 @@ Based on our extensive testing using the MVTec AD dataset:
 | **F1-Score** | ~84.6% | **93.9%** |
 | **Inference Time** | **<5 ms** | ~12.3 ms (GPU) |
 
-<div align="center">
-  <img src="results/fig_5_1_accuracy_evolution.png" alt="Accuracy Evolution" width="48%">
-  <img src="results/fig_5_3_confusion_matrix.png" alt="Confusion Matrix" width="48%">
-</div>
+
 
 ---
 
